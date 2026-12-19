@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=927ec8c3-abea-4217-bb9b-967ff89ab567
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1142563148395819');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1142563148395819&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<title>The Parabolic Equation | Stock Market Study Material</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:radial-gradient(circle at 10% 20%,#0B1120,#030617);
+    font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+}
+
+.mobile-card{
+    max-width:540px;
+    width:100%;
+    margin:0 auto;
+    background:linear-gradient(145deg,#111b2b 0%,#0e1622 100%);
+    border-radius:3rem;
+    box-shadow:0 25px 45px -12px rgba(0,0,0,.6),
+    0 4px 12px rgba(0,0,0,.3),
+    inset 0 1px 0 rgba(255,255,255,.05);
+    padding:2rem 1.8rem;
+    border:1px solid rgba(66,153,225,.2);
+    overflow:hidden;
+}
+
+/* PROFILE */
+
+.profile-wrapper{
+    display:flex;
+    justify-content:center;
+    margin-bottom:1.2rem;
+}
+
+.profile-pic{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid rgba(66,153,225,.5);
+    box-shadow:0 8px 25px rgba(0,100,255,.25);
+    display:block;
+}
+
+/* HEADING */
+
+.hero-heading{
+    text-align:center;
+    margin-bottom:1.8rem;
+}
+
+.hero-heading h1{
+    font-size:2.1rem;
+    font-weight:700;
+    letter-spacing:-.02em;
+    background:linear-gradient(135deg,#FFF8E7,#C0F2FF,#FFE5B4);
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+    line-height:1.2;
+}
+
+.badge-pro{
+    display:inline-block;
+    background:rgba(0,180,216,.2);
+    font-size:.7rem;
+    font-weight:600;
+    padding:.35rem .9rem;
+    border-radius:40px;
+    color:#7bc5f9;
+    margin-top:.5rem;
+}
+
+/* TELEGRAM BUTTON */
+
+.telegram-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    background:linear-gradient(105deg,#1e96e0,#1177bb);
+    width:100%;
+    padding:1rem 1.2rem;
+    border-radius:2.5rem;
+    font-size:1.1rem;
+    font-weight:700;
+    color:white;
+    cursor:pointer;
+    transition:.25s ease;
+    box-shadow:0 8px 20px -8px rgba(0,150,255,.4);
+    text-decoration:none;
+    border:1px solid rgba(255,255,255,.25);
+}
+
+.telegram-btn:hover{
+    transform:scale(1.02);
+    background:linear-gradient(105deg,#28a7f0,#1f85c7);
+    box-shadow:0 12px 28px -8px #1e96e0;
+}
+
+.telegram-btn i{
+    font-size:1.4rem;
+}
+
+.btn-wrapper{
+    margin:1.5rem 0 1rem;
+}
+
+/* FEATURES */
+
+.insight-grid{
+    background:rgba(10,18,30,.6);
+    backdrop-filter:blur(8px);
+    border-radius:2rem;
+    padding:1.4rem 1.2rem;
+    margin:1.8rem 0;
+    border:1px solid rgba(64,128,255,.25);
+}
+
+.feature-item{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    padding:.9rem 0;
+    border-bottom:1px solid rgba(72,187,255,.15);
+    font-size:.98rem;
+    font-weight:500;
+    color:#EFF3FF;
+}
+
+.feature-item:last-child{
+    border-bottom:none;
+}
+
+.feature-icon{
+    width:40px;
+    text-align:center;
+    font-size:1.45rem;
+}
+
+.feature-text{
+    flex:1;
+    line-height:1.4;
+    font-weight:500;
+    word-break:break-word;
+}
+
+.feature-text strong{
+    color:#FFD966;
+    font-weight:700;
+}
+
+.live-badge{
+    background:rgba(220,38,38,.2);
+    padding:.2rem .8rem;
+    border-radius:30px;
+    font-size:.75rem;
+    font-weight:600;
+    color:#ff8787;
+    display:inline-block;
+    margin-left:.5rem;
+}
+
+/* COUNTDOWN */
+
+.auto-redirect-container{
+    margin-top:1rem;
+    margin-bottom:.5rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:rgba(0,0,0,.35);
+    padding:.65rem 1.2rem;
+    border-radius:60px;
+    font-size:.85rem;
+    color:#cfdfed;
+    border:1px solid rgba(255,255,255,.08);
+    gap:.75rem;
+    flex-wrap:wrap;
+}
+
+.countdown-text{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.countdown-timer{
+    font-weight:800;
+    background:#0e1a26;
+    padding:.2rem .6rem;
+    border-radius:40px;
+    font-family:monospace;
+    font-size:1rem;
+    color:#7cc9ff;
+}
+
+.stop-redirect-btn{
+    background:rgba(220,60,60,.7);
+    border:none;
+    padding:.4rem 1rem;
+    border-radius:40px;
+    font-size:.75rem;
+    font-weight:600;
+    color:white;
+    cursor:pointer;
+}
+
+.redirect-cancelled{
+    color:#a0ffb0;
+    font-size:.75rem;
+    font-weight:500;
+}
+
+/* DISCLAIMER */
+
+.disclaimer-note{
+    text-align:center;
+    font-size:.65rem;
+    line-height:1.5;
+    color:#9aafc9;
+    margin-top:1.2rem;
+    padding:0 .5rem;
+}
+
+.age-warning{
+    display:inline-block;
+    background:rgba(255,200,100,.15);
+    color:#ffcc80;
+    padding:.2rem .7rem;
+    border-radius:30px;
+    font-size:.65rem;
+    font-weight:600;
+    margin-top:.5rem;
+}
+
+/* AD BUILD AGENCY FOOTER */
+
+.promo{
+    text-align:center;
+    margin-top:22px;
+    padding:14px 10px;
+    border-top:1px solid rgba(255,255,255,.08);
+    color:#aab8cc;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.3px;
+}
+
+.promo a{
+    color:#55c7ff;
+    font-weight:800;
+    text-decoration:none !important;
+    letter-spacing:.7px;
+    transition:color .2s ease;
+}
+
+.promo a:hover{
+    color:#ffffff;
+}
+
+/* MOBILE */
+
+a{
+    text-decoration:none !important;
+}
+
+@media(max-width:500px){
+
+    body{
+        padding:14px;
+    }
+
+    .mobile-card{
+        padding:1.6rem 1.2rem;
+        border-radius:2rem;
+    }
+
+    .hero-heading h1{
+        font-size:1.7rem;
+    }
+
+    .profile-pic{
+        width:80px;
+        height:80px;
+    }
+
+    .telegram-btn{
+        padding:.9rem 1rem;
+        font-size:1rem;
+        gap:8px;
+    }
+
+    .telegram-btn i{
+        font-size:1.3rem;
+    }
+
+    .feature-item{
+        gap:.75rem;
+        padding:.7rem 0;
+        font-size:.88rem;
+    }
+
+    .feature-icon{
+        width:32px;
+        font-size:1.25rem;
+    }
+
+    .auto-redirect-container{
+        padding:.6rem .8rem;
+        font-size:.75rem;
+    }
+
+    .promo{
+        font-size:11px;
+        margin-top:18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="mobile-card">
+
+    <!-- PROFILE PICTURE -->
+    <div class="profile-wrapper">
+        <img class="profile-pic"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KjlUSY4UG7p3wZCoXh1a5twNLzxdfsJd9i2pcJrjqQ&s=10"
+        alt="Profile"
+        loading="lazy"
+        onerror="this.style.display='none';">
+    </div>
+
+    <!-- HEADING -->
+    <div class="hero-heading">
+        <h1>Trade With<br>Sudharshan</h1>
+
+        <div class="badge-pro">
+            <i class="fas fa-chart-line"></i>
+            SEBI Registered | Verified Signals
+        </div>
+    </div>
+
+    <!-- FIRST TELEGRAM BUTTON -->
+    <div class="btn-wrapper">
+        <a href="https://t.me/+LkkQoMtqfIRjOGRl"
+        
+        
+        target="_blank"
+        rel="noopener noreferrer"
+        class="telegram-btn"
+        id="telegramBtnTop">
+
+            <i class="fab fa-telegram-plane"></i>
+            <span>Join Telegram Channel</span>
+            <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <!-- FEATURES -->
+    <div class="insight-grid">
+
+        <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <div class="feature-text">
+                <strong>Premium Calls</strong> • High accuracy setups ⚡
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">📊</div>
+            <div class="feature-text">
+                <strong>Stock Market Calls</strong> • NSE & BSE insights 📊
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <div class="feature-text">
+                <strong>100% Profit Trades</strong> • Consistent winning ratio 💰
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">📡</div>
+            <div class="feature-text">
+                <strong>Live Market Analysis</strong> • Real-time during hours 📡
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">🔴</div>
+            <div class="feature-text">
+                <strong>LIVE MARKET ✓ 100% PROFIT</strong>
+                <span class="live-badge">ACTIVE NOW</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SECOND TELEGRAM BUTTON -->
+    <div class="btn-wrapper">
+        <a href="https://t.me/+LkkQoMtqfIRjOGRl"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="telegram-btn"
+        id="telegramBtnBottom">
+
+            <i class="fab fa-telegram-plane"></i>
+            <span>Join Telegram Channel</span>
+            <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <!-- COUNTDOWN -->
+    <div class="auto-redirect-container" id="redirectContainer">
+
+        <div class="countdown-text">
+            <i class="fas fa-paper-plane"></i>
+            <span>Auto-redirect to Telegram in</span>
+            <span class="countdown-timer" id="countdownSeconds">7</span>
+            <span>s</span>
+        </div>
+
+        <button class="stop-redirect-btn" id="stopRedirectBtn">
+            ✕ Stop
+        </button>
+
+    </div>
+
+    <!-- DISCLAIMER -->
+    <div class="disclaimer-note">
+        <i class="fas fa-shield-alt"></i>
+        This channel is strictly for educational and informational purposes only.
+        No investment advice, tips, or guaranteed returns are provided.
+        Financial markets involve risk. Please consult a registered financial advisor before making decisions.
+
+        <br>
+
+        <span class="age-warning">
+            🔞 Must be 18 years or older to join
+        </span>
+    </div>
+
+    <!-- AD BUILD AGENCY PROMOTION -->
+    <p class="promo">
+        Promoted By
+        <a href="https://t.me/+3XoqJNLxYHswNTc1"
+        target="_blank"
+        rel="noopener noreferrer">
+            AD BUILD AGENCY
+        </a>
+    </p>
+
+</div>
+
+<!-- COUNTDOWN SCRIPT -->
+<script>
+(function(){
+
+    const TELEGRAM_URL = "https://t.me/+LkkQoMtqfIRjOGRl";
+
+    const countdownElem = document.getElementById('countdownSeconds');
+    const stopBtn = document.getElementById('stopRedirectBtn');
+    const redirectContainer = document.getElementById('redirectContainer');
+
+    const topBtn = document.getElementById('telegramBtnTop');
+    const bottomBtn = document.getElementById('telegramBtnBottom');
+
+    let countdown = 7;
+    let countdownInterval = null;
+    let isRedirectCancelled = false;
+
+    function performRedirect(){
+        if(!isRedirectCancelled){
+            window.location.href = TELEGRAM_URL;
+        }
+    }
+
+    function cancelAutoRedirect(){
+
+        if(isRedirectCancelled) return;
+
+        isRedirectCancelled = true;
+
+        if(countdownInterval){
+            clearInterval(countdownInterval);
+            countdownInterval = null;
+        }
+
+        if(redirectContainer){
+            redirectContainer.innerHTML = `
+                <div class="countdown-text redirect-cancelled">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Auto-redirect cancelled</span>
+                </div>
+                <span style="font-size:.7rem;">✓ You are in control</span>
+            `;
+        }
+    }
+
+    function startAutoRedirect(){
+
+        countdown = 7;
+
+        countdownInterval = setInterval(function(){
+
+            if(isRedirectCancelled){
+                clearInterval(countdownInterval);
+                return;
+            }
+
+            countdown--;
+
+            if(countdownElem){
+                countdownElem.innerText = countdown;
+            }
+
+            if(countdown <= 0){
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+                performRedirect();
+            }
+
+        },1000);
+    }
+
+    if(stopBtn){
+        stopBtn.addEventListener('click',function(e){
+            e.preventDefault();
+            cancelAutoRedirect();
+        });
+    }
+
+    function handleManualTelegramClick(){
+        cancelAutoRedirect();
+    }
+
+    if(topBtn){
+        topBtn.addEventListener('click',handleManualTelegramClick);
+    }
+
+    if(bottomBtn){
+        bottomBtn.addEventListener('click',handleManualTelegramClick);
+    }
+
+    if(document.readyState === 'loading'){
+        document.addEventListener('DOMContentLoaded',startAutoRedirect);
+    }else{
+        startAutoRedirect();
+    }
+
+})();
+</script>
+
+</body>
+</html>
